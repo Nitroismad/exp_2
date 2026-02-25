@@ -1,0 +1,17 @@
+<style name="CalcBtn">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">80dp</item>
+    <item name="android:layout_weight">1</item>
+    <item name="android:textSize">22sp</item>
+    <item name="android:background">#444</item>
+    <item name="android:textColor">#fff</item>
+</style>
+
+<style name="CalcBtnOp">
+<item name="android:layout_width">0dp</item>
+<item name="android:layout_height">80dp</item>
+<item name="android:layout_weight">1</item>
+<item name="android:textSize">22sp</item>
+<item name="android:background">#ff9800</item>
+<item name="android:textColor">#fff</item>
+</style>
